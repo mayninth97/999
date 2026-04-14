@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>游戏人格测试</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 开始页面 -->
+        <div id="start-screen" class="screen">
+            <h1>游戏人格测试</h1>
+            <p>回答15个问题，发现你的游戏人格！</p>
+            <button id="start-btn">开始测试</button>
+        </div>
+
+        <!-- 题目页面 -->
+        <div id="question-screen" class="screen" style="display: none;">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <h2 id="question-number">问题 1/15</h2>
+            <h3 id="question-text">问题内容</h3>
+            <div class="options">
+                <button class="option" data-index="0"></button>
+                <button class="option" data-index="1"></button>
+                <button class="option" data-index="2"></button>
+                <button class="option" data-index="3"></button>
+            </div>
+        </div>
+
+        <!-- 结果页面 -->
+        <div id="result-screen" class="screen" style="display: none;">
+            <h1>测试结果</h1>
+            <div class="result-content">
+                <div class="character-info">
+                    <h2 id="character-name">角色名称</h2>
+                    <p id="character-game">游戏来源</p>
+                </div>
+                <div class="personality-analysis">
+                    <h3>性格解析</h3>
+                    <p id="personality-text">性格解析内容</p>
+                </div>
+            </div>
+            <button id="restart-btn">重新测试</button>
+            <div class="watermark">原创作者mayninth</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
